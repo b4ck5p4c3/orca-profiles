@@ -1,0 +1,53 @@
+{
+    "type": "filament",
+    "compatible_printers": [
+        "Mamont 0.4 mm",
+        "Voron 2.4 250 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "fan_max_speed": [
+        "60"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "0.935"
+    ],
+    "filament_max_volumetric_speed": [
+        "23"
+    ],
+    "filament_notes": [
+        "Base ABS tuning by @forkingu, 2026-04-07, using purple ABS. Retraction set to 0.2 mm on 2026-04-13 after testing 0.1 mm."
+    ],
+    "filament_retraction_length": [
+        "0.2"
+    ],
+    "filament_settings_id": [
+        "Generic ABS @Mamont 0.4 mm"
+    ],
+    "from": "User",
+    "inherits": "Generic ABS @System",
+    "name": "Generic ABS @Mamont 0.4 mm",
+    "nozzle_temperature": [
+        "250"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "250"
+    ],
+    "overhang_fan_speed": [
+        "60"
+    ],
+    "pressure_advance": [
+        "0.035"
+    ],
+    "slow_down_for_layer_cooling": [
+        "0"
+    ],
+    "slow_down_layer_time": [
+        "1"
+    ],
+    "version": "2.3.2.60"
+}

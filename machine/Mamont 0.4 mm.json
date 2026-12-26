@@ -1,0 +1,66 @@
+{
+    "type": "machine",
+    "before_layer_change_gcode": ";BEFORE_LAYER_CHANGE\n;[layer_z]\nTIMELAPSE_TAKE_FRAME\nG92 E0\n",
+    "default_bed_type": "Textured PEI Plate",
+    "fan_speedup_overhangs": "0",
+    "fan_speedup_time": "1.5",
+    "from": "User",
+    "host_type": "octoprint",
+    "inherits": "Voron 2.4 250 0.4 nozzle",
+    "machine_max_acceleration_extruding": [
+        "14000",
+        "14000"
+    ],
+    "machine_max_acceleration_travel": [
+        "14000",
+        "14000"
+    ],
+    "machine_max_acceleration_x": [
+        "14000",
+        "14000"
+    ],
+    "machine_max_acceleration_y": [
+        "14000",
+        "14000"
+    ],
+    "machine_max_jerk_x": [
+        "5",
+        "5"
+    ],
+    "machine_max_jerk_y": [
+        "5",
+        "5"
+    ],
+    "machine_max_speed_x": [
+        "750",
+        "200"
+    ],
+    "machine_max_speed_y": [
+        "750",
+        "200"
+    ],
+    "machine_max_speed_z": [
+        "20",
+        "12"
+    ],
+    "machine_start_gcode": "PRINT_START NOZZLE=0.4 EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single] LAYER_HEIGHT=[initial_layer_print_height]\n",
+    "name": "Mamont 0.4 mm",
+    "nozzle_type": ["stainless_steel"],
+    "print_host": "mamont.int.bksp.in",
+    "printable_height": "216",
+    "printer_extruder_id": [
+        "1"
+    ],
+    "printer_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "printer_settings_id": "Mamont 0.4 mm",
+    "retraction_length": [
+        "0.4"
+    ],
+    "support_multi_bed_types": "1",
+    "version": "2.3.1.10",
+    "z_hop_types": [
+        "Spiral Lift"
+    ]
+}

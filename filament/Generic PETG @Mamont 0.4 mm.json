@@ -1,5 +1,7 @@
 {
+    "type": "filament",
     "compatible_printers": [
+        "Mamont 0.4 mm",
         "Voron 2.4 250 0.4 nozzle"
     ],
     "enable_pressure_advance": [
@@ -8,17 +10,20 @@
     "filament_extruder_variant": [
         "Direct Drive Standard"
     ],
-    "filament_max_volumetric_speed": [
-        "20"
-    ],
     "filament_settings_id": [
-        "Default PLA profile @0.20mm Standard @Mamont 0.4n"
+        "Generic PETG @Mamont 0.4 mm"
     ],
     "from": "User",
-    "inherits": "Generic PLA @System",
-    "name": "Default PLA profile @0.20mm Standard @Mamont 0.4n",
+    "inherits": "Generic PETG @System",
+    "name": "Generic PETG @Mamont 0.4 mm",
+    "nozzle_temperature": [
+        "225"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "225"
+    ],
     "pressure_advance": [
-        "0.045"
+        "0.05"
     ],
     "version": "2.3.1.10"
 }

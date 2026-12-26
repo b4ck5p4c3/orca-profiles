@@ -1,0 +1,26 @@
+{
+    "type": "filament",
+    "compatible_printers": [
+        "Mamont 0.4 mm",
+        "Voron 2.4 250 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_notes": [
+        "Baseline only. Explicitly restore Mamont’s configured pressure advance to avoid carrying over the previous spool setting. Calibrate for the installed nozzle and spool."
+    ],
+    "filament_settings_id": [
+        "Generic ASA @Mamont 0.4 mm"
+    ],
+    "from": "User",
+    "inherits": "Generic ASA @System",
+    "name": "Generic ASA @Mamont 0.4 mm",
+    "pressure_advance": [
+        "0.035"
+    ],
+    "version": "2.3.1.10"
+}

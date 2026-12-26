@@ -1,8 +1,5 @@
 {
-    "compatible_prints": [
-        "0.08mm Quality @Mamont 0.2n",
-        "0.08mm Quality-fast @Mamont 0.2n"
-    ],
+    "type": "filament",
     "enable_pressure_advance": [
         "1"
     ],
@@ -13,11 +10,11 @@
         "15"
     ],
     "filament_settings_id": [
-        "Default PLA profile @0.08mm Quality @Mamont 0.2n"
+        "Generic PLA @Mamont 0.2 mm"
     ],
     "from": "User",
     "inherits": "Generic PLA @System",
-    "name": "Default PLA profile @0.08mm Quality @Mamont 0.2n",
+    "name": "Generic PLA @Mamont 0.2 mm",
     "nozzle_temperature": [
         "210"
     ],
@@ -30,5 +27,9 @@
     "slow_down_layer_time": [
         "2.5"
     ],
-    "version": "2.3.1.10"
+    "version": "2.3.1.10",
+    "compatible_printers": [
+        "Mamont 0.2 mm",
+        "Voron 2.4 250 0.2 nozzle"
+    ]
 }

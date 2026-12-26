@@ -1,5 +1,7 @@
 {
+    "type": "filament",
     "compatible_printers": [
+        "Mamont 0.4 mm",
         "Voron 2.4 250 0.4 nozzle"
     ],
     "enable_pressure_advance": [
@@ -18,17 +20,11 @@
         "10"
     ],
     "filament_settings_id": [
-        "Generic TPU @System - Copy"
+        "Generic TPU @Mamont 0.4 mm"
     ],
     "from": "User",
-    "hot_plate_temp": [
-        "90"
-    ],
-    "hot_plate_temp_initial_layer": [
-        "90"
-    ],
     "inherits": "Generic TPU @System",
-    "name": "Generic TPU @System - Copy",
+    "name": "Generic TPU @Mamont 0.4 mm",
     "nozzle_temperature": [
         "230"
     ],

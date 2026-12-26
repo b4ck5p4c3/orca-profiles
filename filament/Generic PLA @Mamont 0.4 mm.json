@@ -1,0 +1,26 @@
+{
+    "type": "filament",
+    "compatible_printers": [
+        "Mamont 0.4 mm",
+        "Voron 2.4 250 0.4 nozzle"
+    ],
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_max_volumetric_speed": [
+        "20"
+    ],
+    "filament_settings_id": [
+        "Generic PLA @Mamont 0.4 mm"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA @System",
+    "name": "Generic PLA @Mamont 0.4 mm",
+    "pressure_advance": [
+        "0.045"
+    ],
+    "version": "2.3.1.10"
+}
